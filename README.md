@@ -66,6 +66,7 @@ Target domain
 subdomain-enumerator/
 ├── enumerator.py     ← Main tool
 ├── Dockerfile        ← Container definition
+├── requirements.txt  ← Python dependencies
 ├── wordlist.txt      ← Subdomain wordlist for brute-force
 └── README.md
 ```
@@ -79,7 +80,7 @@ subdomain-enumerator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/subdomain-enumerator.git
+git clone https://github.com/ASHIKALIPULIMOOTTIL/subdomain-enumerator.git
 cd subdomain-enumerator
 ```
 
